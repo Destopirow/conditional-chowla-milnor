@@ -1,0 +1,12 @@
+Python 3.12.16 SymPy 1.14.0
+python3 verify_cyclotomic.py
+q=(5,) k=2 H=(1,): opposite=2 critical=1 total=3
+q=(5,) k=2 H=(1, 2, 3, 4): opposite=2 critical=2 total=4
+q=(3, 5) k=2 H=(1, 4, 11, 14): opposite=3 critical=1 total=4
+q=(3, 5) k=2 H=(1, 2, 4, 7, 8, 11, 13, 14): opposite=3 critical=2 total=5
+q=(3, 4, 6) k=3 H=(1, 5, 7, 11): opposite=1 critical=2 total=3
+PASS: 183 critical character-restriction ranks, 108 rational Euler inversion basis tests.
+2.325 s; cumulative highest child RSS 49096 KiB
+python3 verify_orbit_steps.py
+PASS: 576 finite Gauss formulas, including imprimitive and conductor 1; 44 strict odd trivial-character comparisons; 2700 rational winding moments.
+1.169 s; cumulative highest child RSS 49096 KiB
