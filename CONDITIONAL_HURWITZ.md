@@ -1,7 +1,10 @@
 # Conditional Chowla–Milnor and polynomial relations of Hurwitz values
 
-Conditional research note, 14 December 2026. Every transcendental conclusion below
-is explicitly conditional on Input D. The cyclotomic and finite
+Research note, 14 December 2026. The full transcendence-dependent scope
+is conditional on Input D, a preprint claim with a supplied argument
+not independently verified here. The small-modulus subcase of §3 instead
+deduces its result from the independently replayed Lean HoffmanBasis
+theorem, with no conjectural premise. The cyclotomic and finite
 linear-algebra calculations do not assume Input D.
 
 ## 1. Problem and exact scope of the input
@@ -121,8 +124,10 @@ Sutherland's separate replay](https://math.mit.edu/~drew/leopoldt/#hoffmanbasis)
 records the exact statement and passing Comparator and kernel checks
 for commit `0a7d702ba75d`; the challenge's `sorry` slots are the
 statements to match, not the solution. Thus this subcase reduces to
-an explicitly Comparator-checked input, unlike D. The elementary
-reduction in this note has not itself been formalized or kernel-checked.
+an explicitly Comparator-checked theorem, unlike D. It is a deduction
+from a proved input, not a conditional theorem assuming an open
+conjecture. The elementary reduction in this note has not itself
+been formalized or kernel-checked.
 At even k,q=2 the result follows unconditionally from ζ(2j) being a
 nonzero rational multiple of π^(2j). At even k and q=3,4,6 the same
 shortcut generally does not apply.

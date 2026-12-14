@@ -1,8 +1,23 @@
 # Conditional Chowla–Milnor and algebraic relations of Hurwitz zeta values
 
-**A conditional research note, not an unconditional resolution of the conjecture.** This note studies Hurwitz zeta values ζ(k,a/q) at integers k≥2 and reduced rational arguments. It proves a dependency-transparent implication to the **strong Chowla–Milnor conjecture**, gives exact linear dimensions over number fields across several moduli, and describes the polynomial relation ideal for arbitrary finite selections across moduli and weights.
+**The general theorem is conditional; this is not a full resolution of the conjecture.** This note studies Hurwitz zeta values ζ(k,a/q) at integers k≥2 and reduced rational arguments. It proves a dependency-transparent implication to the **strong Chowla–Milnor conjecture**, gives exact linear dimensions over number fields across several moduli, and describes the polynomial relation ideal for arbitrary finite selections across moduli and weights.
 
-## Assumptions and new deductions
+## Dependency status: prior theorem, provisional proof, or open conjecture
+
+An AI-authored theorem with a checked proof is cited as a **proved
+dependency**, not as an open conjecture. A preprint that supplies an
+argument we have not independently verified is a different category
+from a conjecture assumed without a proof. Both the dependency and
+the downstream deduction have their own verification status.
+
+| Scope | Status of the mathematical input |
+|---|---|
+| Odd k, q∈{2,3,4,6} | Deduction from the exact independently replayed OpenAI HoffmanBasis Lean theorem; no D or A–C and no open conjecture assumed. Our downstream deduction is mathematical, not Lean-formalized. |
+| Full general rank and ideal results | Conditional on D, a claimed preprint theorem not independently established here. |
+| Alternative full-scope route | Conditional on the specific A–C dependency chain; the general OpenAI orbit claim A and the comparison and injectivity inputs B–C are not justified by the HoffmanBasis replay. |
+| Even k, q=2 | Classical result from Euler’s evaluation of even zeta values. |
+
+## Inputs and new deductions
 
 - **Main proof, assumption D:** π and all noncritical primitive Dirichlet L-values at integer weights k≥2 are jointly algebraically independent over the algebraic numbers. This is claimed in [Dave Goel's preprint v1.03](https://github.com/david44hello/paper_catalans-constant-and-its-cousins-are-transcendental), Theorem 1.1. We do not independently establish that input.
 - **Alternative route, assumptions A–C:** The stronger Goel theorem need not be used as a black box. The [ordinary-path supplement](ORDINARY_PATH_ORBIT.md) reduces the required input to [OpenAI's period-orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and specified comparison and 2-adic injectivity inputs. Those inputs are stated separately and are not proved here. [OpenAI's Lean scope note](https://github.com/openai/math/blob/main/lean/docs/382.md) does not cover the general period-orbit theorem or the comparison machinery wholesale.
